@@ -1,0 +1,62 @@
+
+.navbar{
+    width: 100%;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 7px;
+}
+.main-header{
+    padding-left: 20px;
+    font-size: 17px;
+    color: #242424;
+    text-shadow: 5px;
+}
+.search-box{
+    background-color: #242424;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+    
+}
+.search-icon{
+    color: #fff;
+
+}
+.search-box input{
+    padding: 6px;
+    background: transparent;
+    border: 0;
+    outline: 0;
+    border-radius: 50px;
+    color: #fff;
+    font-size: 17px;
+}
+
+ul{
+    flex: 1;
+    text-align: center;
+    list-style: none;
+}
+
+ul li{
+    display: inline-block;
+    margin: 10px 20px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.login{
+    background-color: #242424;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 10%;
+    margin-left: 40px;
+}
+
+.login-button{
+    cursor: pointer;
+}
+
